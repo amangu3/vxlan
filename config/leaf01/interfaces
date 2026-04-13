@@ -1,6 +1,12 @@
 # interfaces(5) file used by ifup(8) and ifdown(8)
 auto lo
 iface lo inet loopback
+    address 1.1.1.1/32
+
+auto swp1
+iface swp1
+    address 12.0.0.1/24
+    address 13.0.0.1/24
 
 auto mgmt
 iface mgmt
