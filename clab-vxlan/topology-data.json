@@ -1,0 +1,261 @@
+{
+  "name": "vxlan",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "mgmt",
+        "bridge": "br-8e86821344a2",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "leaf01": {
+      "index": "0",
+      "shortname": "leaf01",
+      "longname": "clab-vxlan-leaf01",
+      "fqdn": "leaf01.vxlan.io",
+      "group": "",
+      "labdir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/leaf01",
+      "kind": "cvx",
+      "image": "networkop/cx:4.4.0",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.35",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-8e86821344a2",
+        "clab-node-group": "",
+        "clab-node-kind": "cvx",
+        "clab-node-lab-dir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/leaf01",
+        "clab-node-longname": "clab-vxlan-leaf01",
+        "clab-node-name": "leaf01",
+        "clab-node-type": "",
+        "clab-owner": "amangu3",
+        "clab-topo-file": "/home/amangu3/containerlab/vxlan-cum-lab/vxlan_nobinds.yaml",
+        "containerlab": "vxlan"
+      },
+      "port-bindings": [
+      ]
+    },
+    "leaf02": {
+      "index": "1",
+      "shortname": "leaf02",
+      "longname": "clab-vxlan-leaf02",
+      "fqdn": "leaf02.vxlan.io",
+      "group": "",
+      "labdir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/leaf02",
+      "kind": "cvx",
+      "image": "networkop/cx:4.4.0",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-8e86821344a2",
+        "clab-node-group": "",
+        "clab-node-kind": "cvx",
+        "clab-node-lab-dir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/leaf02",
+        "clab-node-longname": "clab-vxlan-leaf02",
+        "clab-node-name": "leaf02",
+        "clab-node-type": "",
+        "clab-owner": "amangu3",
+        "clab-topo-file": "/home/amangu3/containerlab/vxlan-cum-lab/vxlan_nobinds.yaml",
+        "containerlab": "vxlan"
+      },
+      "port-bindings": [
+      ]
+    },
+    "server01": {
+      "index": "2",
+      "shortname": "server01",
+      "longname": "clab-vxlan-server01",
+      "fqdn": "server01.vxlan.io",
+      "group": "",
+      "labdir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/server01",
+      "kind": "cvx",
+      "image": "networkop/cx:4.4.0",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.85",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-8e86821344a2",
+        "clab-node-group": "",
+        "clab-node-kind": "cvx",
+        "clab-node-lab-dir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/server01",
+        "clab-node-longname": "clab-vxlan-server01",
+        "clab-node-name": "server01",
+        "clab-node-type": "",
+        "clab-owner": "amangu3",
+        "clab-topo-file": "/home/amangu3/containerlab/vxlan-cum-lab/vxlan_nobinds.yaml",
+        "containerlab": "vxlan"
+      },
+      "port-bindings": [
+      ]
+    },
+    "server02": {
+      "index": "3",
+      "shortname": "server02",
+      "longname": "clab-vxlan-server02",
+      "fqdn": "server02.vxlan.io",
+      "group": "",
+      "labdir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/server02",
+      "kind": "cvx",
+      "image": "networkop/cx:4.4.0",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.110",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-8e86821344a2",
+        "clab-node-group": "",
+        "clab-node-kind": "cvx",
+        "clab-node-lab-dir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/server02",
+        "clab-node-longname": "clab-vxlan-server02",
+        "clab-node-name": "server02",
+        "clab-node-type": "",
+        "clab-owner": "amangu3",
+        "clab-topo-file": "/home/amangu3/containerlab/vxlan-cum-lab/vxlan_nobinds.yaml",
+        "containerlab": "vxlan"
+      },
+      "port-bindings": [
+      ]
+    },
+    "spine01": {
+      "index": "4",
+      "shortname": "spine01",
+      "longname": "clab-vxlan-spine01",
+      "fqdn": "spine01.vxlan.io",
+      "group": "",
+      "labdir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/spine01",
+      "kind": "cvx",
+      "image": "networkop/cx:4.4.0",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.229",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "master",
+        "clab-mgmt-net-bridge": "br-8e86821344a2",
+        "clab-node-group": "",
+        "clab-node-kind": "cvx",
+        "clab-node-lab-dir": "/home/amangu3/containerlab/vxlan-cum-lab/clab-vxlan/spine01",
+        "clab-node-longname": "clab-vxlan-spine01",
+        "clab-node-name": "spine01",
+        "clab-node-type": "",
+        "clab-owner": "amangu3",
+        "clab-topo-file": "/home/amangu3/containerlab/vxlan-cum-lab/vxlan_nobinds.yaml",
+        "containerlab": "vxlan"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf01",
+          "interface": "swp1",
+          "mac": "aa:c1:ab:18:a9:d7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine01",
+          "interface": "swp1",
+          "mac": "aa:c1:ab:b5:51:28",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf01",
+          "interface": "swp2",
+          "mac": "aa:c1:ab:f2:96:42",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf02",
+          "interface": "swp1",
+          "mac": "aa:c1:ab:df:e3:ba",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf01",
+          "interface": "swp3",
+          "mac": "aa:c1:ab:f8:c0:95",
+          "peer": "z"
+        },
+        "z": {
+          "node": "server01",
+          "interface": "swp1",
+          "mac": "aa:c1:ab:73:d9:16",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf02",
+          "interface": "swp2",
+          "mac": "aa:c1:ab:e1:20:f4",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine01",
+          "interface": "swp2",
+          "mac": "aa:c1:ab:c5:55:3d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf02",
+          "interface": "swp3",
+          "mac": "aa:c1:ab:2f:6c:c6",
+          "peer": "z"
+        },
+        "z": {
+          "node": "server02",
+          "interface": "swp1",
+          "mac": "aa:c1:ab:f6:aa:03",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

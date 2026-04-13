@@ -1,0 +1,26 @@
+---
+leaf01:
+    username: 
+    password: 
+    platform: cvx
+    hostname: 172.20.20.35
+leaf02:
+    username: 
+    password: 
+    platform: cvx
+    hostname: 172.20.20.8
+server01:
+    username: 
+    password: 
+    platform: cvx
+    hostname: 172.20.20.85
+server02:
+    username: 
+    password: 
+    platform: cvx
+    hostname: 172.20.20.110
+spine01:
+    username: 
+    password: 
+    platform: cvx
+    hostname: 172.20.20.229
